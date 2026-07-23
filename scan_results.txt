@@ -1,0 +1,82 @@
+# Nmap 7.99 scan initiated Thu Jul 23 21:14:48 2026 as: nmap -sS -oN scan_results.txt 172.20.10.0/28
+Nmap scan report for 172.20.10.0
+Host is up (0.15s latency).
+All 1000 scanned ports on 172.20.10.0 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.1
+Host is up (0.14s latency).
+All 1000 scanned ports on 172.20.10.1 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.2
+Host is up (0.11s latency).
+All 1000 scanned ports on 172.20.10.2 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.3
+Host is up (0.12s latency).
+All 1000 scanned ports on 172.20.10.3 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.4
+Host is up (0.13s latency).
+All 1000 scanned ports on 172.20.10.4 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.5
+Host is up (0.11s latency).
+All 1000 scanned ports on 172.20.10.5 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.6
+Host is up (0.12s latency).
+All 1000 scanned ports on 172.20.10.6 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.7
+Host is up (0.13s latency).
+All 1000 scanned ports on 172.20.10.7 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.8
+Host is up (0.13s latency).
+All 1000 scanned ports on 172.20.10.8 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.9
+Host is up (0.14s latency).
+All 1000 scanned ports on 172.20.10.9 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.10
+Host is up (0.11s latency).
+All 1000 scanned ports on 172.20.10.10 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.11
+Host is up (0.14s latency).
+All 1000 scanned ports on 172.20.10.11 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.12
+Host is up (0.13s latency).
+All 1000 scanned ports on 172.20.10.12 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.13
+Host is up (0.13s latency).
+All 1000 scanned ports on 172.20.10.13 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.14
+Host is up (0.15s latency).
+All 1000 scanned ports on 172.20.10.14 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 172.20.10.15
+Host is up (0.12s latency).
+All 1000 scanned ports on 172.20.10.15 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+# Nmap done at Thu Jul 23 21:17:11 2026 -- 16 IP addresses (16 hosts up) scanned in 142.80 seconds
